@@ -1,0 +1,363 @@
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+
+body{
+
+    background:#111827;
+
+    color:white;
+
+}
+
+
+
+/* VOLTAR */
+
+
+.voltar{
+
+    display:inline-block;
+
+    margin:25px;
+
+    padding:12px 25px;
+
+    background:#1f2937;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+}
+
+
+
+.voltar:hover{
+
+    background:#00d4ff;
+
+    color:#111827;
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+
+/* CABEÇALHO */
+
+
+/* CABEÇALHO COM BANNER GAMER */
+
+header{
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+
+
+header h1{
+
+    width:90%;
+
+    margin:auto;
+
+    padding:40px;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #1f2937,
+        #111827
+    );
+
+
+    border-radius:20px;
+
+
+    border-bottom:3px solid #00d4ff;
+
+
+    color:#00d4ff;
+
+
+    font-size:45px;
+
+
+    text-shadow:
+
+    0 0 15px #00d4ff;
+
+
+    box-shadow:
+
+    0 0 25px rgba(0,212,255,.3);
+
+}
+
+
+
+
+
+/* CONTEÚDO */
+
+
+.container{
+
+    width:90%;
+
+    max-width:1100px;
+
+    margin:40px auto;
+
+}
+
+
+
+
+
+/* CARD PRINCIPAL */
+
+
+.perfil{
+
+    display:flex;
+
+    gap:40px;
+
+    background:#1f2937;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 0 20px rgba(0,0,0,.5);
+
+}
+
+
+
+
+
+.capa-box img{
+
+    width:280px;
+
+    height:400px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 0 20px rgba(0,212,255,.4);
+
+}
+
+
+
+
+
+.informacoes{
+
+    flex:1;
+
+}
+
+
+
+.informacoes h2{
+
+    color:#00d4ff;
+
+    font-size:38px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+
+/* LINHAS DE INFORMAÇÃO */
+
+
+.linha{
+
+    background:#111827;
+
+    padding:15px;
+
+    margin-bottom:15px;
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    transition:.3s;
+
+}
+
+
+
+.linha:hover{
+
+    box-shadow:
+    0 0 15px rgba(0,212,255,.4);
+
+    transform:translateX(8px);
+
+}
+
+
+
+.linha strong{
+
+    color:#00d4ff;
+
+}
+
+
+
+
+
+/* TEXTOS */
+
+
+.bloco{
+
+    background:#1f2937;
+
+    padding:25px;
+
+    margin-top:30px;
+
+    border-radius:15px;
+
+    border-left:
+    4px solid #00d4ff;
+
+}
+
+
+
+.bloco h3{
+
+    color:#00d4ff;
+
+    font-size:25px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.bloco p{
+
+    color:#ddd;
+
+    font-size:17px;
+
+    line-height:1.7;
+
+}
+
+
+
+
+
+/* MOMENTO MARCANTE */
+
+
+.destaque{
+
+    border-left-color:#0070d1;
+
+}
+
+
+
+.destaque h3{
+
+    color:#0070d1;
+
+}
+
+
+
+
+
+
+
+@media(max-width:800px){
+
+
+    .perfil{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+
+
+    .capa-box img{
+
+        width:230px;
+
+        height:330px;
+
+    }
+
+
+
+    .linha{
+
+        flex-direction:column;
+
+        gap:10px;
+
+    }
+
+
+}
+
+header h1{
+    font-family: 'Orbitron', sans-serif;
+    font-size: 70px;
+    font-weight: bold;
+    color: #FFD400;
+    letter-spacing: 5px;
+
+    text-shadow:
+        3px 3px #ff0066,
+        -3px -3px #2325b8,
+        0 0 20px #FFD400;
+}
+
